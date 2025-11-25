@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untitled Document</title>
+<style>
+    @font-face {
+        font-family: Candara;
+        src: url("Candara.ttf");
+    } h1 {
+        text-align: center;
+        font-weight: normal;
+    } form {
+        width: 600px;
+        min-height: 600px;
+        padding: 24px;
+        background: pink;
+        margin: 36px auto;
+        border: 1px solid white;
+        box-shadow: 2px 3px 6px grey;
+        border-radius: 18px;
+        font: 14pt/1.2em Candara;
+    } fieldset {
+        margin-top: 18px;
+    } #personal input, #submit {
+        width: 100%;
+        height: 24px;
+        margin-bottom: 12px;
+    }
+</style>
+</head>
+
+<body>
+    <form action="https://formsubmit.co/reyesr39@unlv.nevada.edu" method="post">
+    <h1>Contact Me!</h1>
+	<label for="fname">First Name</label><br/>
+	<input type="text" id="fname" value="First name" /><br/>
+	<label for="lname">Last Name</label><br/>
+	<input type="text" id="lname" value="Last Name" /><br/>
+		
+	<fieldset>
+	<legend>Reason for contacting me</legend>
+	<input type="radio" name="inquiry" id="project" value="Project" />
+	<label for="project">Project Inquiry</label><br/>
+  	<input type="radio" name="services" id="consulting" value="Design" />
+	<label for="collaboration">Collaboration</label><br/>
+	<input type="radio" name="questions" id="general" value="General" />
+	<label for="general">General Questions</label>
+	</fieldset>
+	<fieldset>
+	<legend>What are you Looking for?</legend>
+	<input type="checkbox" name="branding" id="branding" value="Branding" />
+	<label for="branding">Branding</label><br/>
+		<input type="checkbox" name="motion graphics" id="motion graphics" value="Motion Graphics" />
+	<label for="motion graphics">Motion Graphics</label><br/>
+	<input type="checkbox" name="packaging design" id="packaging design" value="packaging design" />
+	<label for="packaging design">Packaging Design</label>
+	</fieldset>
+	<fieldset>
+	<legend>Time frame</legend>
+	<select multiple> 
+		<option value="">When do you want to start working with me?</option>
+		<option value="month">This month</option>
+		<option value="quarter">This quarter</option>
+		<option value="year">This year</option>
+		<option value="ASAP">ASAP</option>
+	</select>
+	</fieldset>
+	<input type="submit" value="Submit" />
+  	</form>
+</body>
+</html>
+
